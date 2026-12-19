@@ -1,0 +1,9 @@
+{
+    "name": "Alice",
+    "age": 30,
+    "skills": ["Swift", "Python", "Kotlin"],
+    "profile": {
+        "github": "alice-dev",
+        "experience": 5
+    }
+}

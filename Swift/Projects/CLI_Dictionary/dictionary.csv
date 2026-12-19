@@ -1,0 +1,60 @@
+apple,A fruit that keeps the doctor away
+swift,A modern programming language developed by Apple
+variable,A named storage that holds data values
+function,A reusable block of code that performs a specific task
+class,A blueprint for creating objects that encapsulate data and behavior
+struct,A lightweight data type for storing related values
+protocol,A set of method and property requirements a type can adopt
+loop,A programming construct used to repeat a block of code
+array,A collection that stores multiple values of the same type in an ordered list
+dictionary,A collection that stores key-value pairs for fast lookups
+optional,A type that represents a value that can be either something or nothing
+closure,A self-contained block of functionality that can be passed and executed
+enum,A type that defines a group of related values
+inheritance,A mechanism where a class derives properties and behavior from another class
+polymorphism,The ability of different types to be treated as the same type through a shared interface
+recursion,A technique where a function calls itself to solve a problem
+algorithm,A step-by-step procedure for solving a computational problem
+bug,An error or flaw in a program that causes unexpected behavior
+debugging,The process of finding and fixing errors in code
+compile,The process of converting source code into executable machine code
+runtime,The period when a program is executing commands
+framework,A collection of prewritten code and tools to help developers build software faster
+library,A set of precompiled routines a program can use
+developer,A person who writes and maintains software
+software,A set of instructions and data that tell a computer what to do
+hardware,The physical components of a computer system
+command,A directive given to a program or operating system to perform an action
+input,Data provided to a program for processing
+output,The result produced by a program after processing input
+database,An organized collection of structured information stored electronically
+file,A unit of digital information stored on a computer
+path,The location of a file or directory in the file system
+server,A computer that provides data or services to other computers over a network
+client,A computer or software that requests services from a server
+network,A system of interconnected computers that share resources and data
+API,A set of rules that allows different software systems to communicate with each other
+token,A small piece of data used for authentication or access control
+encryption,The process of converting data into a secure format to prevent unauthorized access
+decryption,The process of converting encrypted data back into its original form
+syntax,The set of rules defining how programs must be written to be understood by a compiler
+logic,The reasoning that controls the flow and decisions of a program
+data,A collection of facts, numbers, or information processed by a computer
+constant,A fixed value that does not change during program execution
+looping,The repeated execution of a section of code until a condition is met
+iteration,A single cycle of a loop
+project,A structured set of files, resources, and code to build a software application
+module,A unit of code organization that groups related functionality
+package,A collection of modules or libraries used together
+thread,The smallest unit of a process that can be scheduled and executed
+process,An instance of a program running on a computer
+queue,A data structure that stores elements in first-in, first-out order
+stack,A data structure that stores elements in last-in, first-out order
+pointer,A variable that holds the memory address of another variable
+compiler,A tool that translates source code into executable code
+interpreter,A program that executes source code line by line
+version control,A system for tracking changes in source code over time
+repository,A storage location where code and related files are kept
+branch,A separate line of development within a version control system
+merge,The process of integrating changes from different branches
+commit,An operation that saves changes in version control with a message
