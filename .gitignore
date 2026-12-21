@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+tempCodeRunnerFile.*
+
+# Build output
+*.o
+*.out
+*.exe
+*.class
+*.jar
+bin/
+obj/
+target/
+dist/
+node_modules/
